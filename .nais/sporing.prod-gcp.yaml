@@ -2,6 +2,9 @@ spec:
   gcp:
     sqlInstances:
       - type: POSTGRES_17
+        maintenance:
+          day: 1
+          hour: 3 # UTC: kl. 04 norsk vintertid, kl. 05 sommertid
         tier: db-custom-1-3840
         diskAutoresize: true
         databases:
